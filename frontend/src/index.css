@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 15px/1.5 system-ui, sans-serif;
+  background: #E8EDF4;
+  color: #442F35;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+}
